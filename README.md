@@ -12,3 +12,4 @@ This repository contains my Week 1 AI Foundations assignment.
 - JSON
 - GitHub
 - VS Code
+- Created using Python and GitHub.
